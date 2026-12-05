@@ -1,4 +1,4 @@
-# portwho-java
+# devopsies-java
 
 A Java CLI tool structured with **MVC** to inspect which process owns a local port on Windows, built as a foundation for local DevOps orchestration (Rancher Desktop, Gitea/OpenCode, and SonarQube).
 
